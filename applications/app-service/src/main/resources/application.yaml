@@ -1,5 +1,7 @@
 server:
-  port: 8080
+  port: 8070
+  servlet:
+    context-path: /messaging/v1
 spring:
   application:
     name: "messaging"
@@ -7,6 +9,9 @@ spring:
     add-properties: false
   profiles:
     include: null
+security:
+  jwt:
+    secret: ${JWT_SECRET}
 springdoc:
   swagger-ui.path: "/v3/swagger-ui.html"
   api-docs.path: "/v3/api-docs"
