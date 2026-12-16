@@ -4,5 +4,5 @@ import com.pragma.messaging.model.messagemodel.MessageModel;
 
 public interface MessageSenderGateway {
 
-//    void send(MessageModel messageModel);
+    void send(MessageModel messageModel);
 }

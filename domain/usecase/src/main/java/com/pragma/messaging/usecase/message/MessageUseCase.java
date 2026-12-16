@@ -7,10 +7,10 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 public class MessageUseCase {
 
-//    private final MessageSenderGateway messageSenderGateway;
-//
-//    public void sendMessage(MessageModel message) {
-//        messageSenderGateway.send(message);
-//    }
+    private final MessageSenderGateway messageSenderGateway;
+
+    public void sendMessage(MessageModel message) {
+        messageSenderGateway.send(message);
+    }
 
 }
