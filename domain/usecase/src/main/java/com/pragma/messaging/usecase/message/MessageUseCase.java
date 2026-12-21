@@ -10,8 +10,10 @@ public class MessageUseCase {
     private final MessageSenderGateway messageSenderGateway;
 
     public void sendMessage(MessageModel message) {
-        System.out.println("SE ENVIA MENSAJE:" + message.getMessage());
-        System.out.println("AL NUMERO" + message.getCellphone());
+        messageSenderGateway.send(MessageModel.builder()
+                .cellphone(message.getCellphone())
+                .message(message.getMessage())
+                .build());
     }
 
 }
